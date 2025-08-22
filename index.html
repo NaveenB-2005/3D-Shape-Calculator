@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Shape Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>3D Shape Calculator</h1>
+
+    <div class="form-group">
+      <label for="shape">Select Shape:</label>
+      <select id="shape">
+        <option value="">-- Choose Shape --</option>
+        <option value="cube">Cube</option>
+        <option value="sphere">Sphere</option>
+        <option value="cylinder">Cylinder</option>
+        <option value="cone">Cone</option>
+        <option value="box">Rectangular Box</option>
+      </select>
+    </div>
+
+    <!-- Dynamic inputs will appear here -->
+    <div id="inputs"></div>
+
+    <button id="calcBtn">Calculate</button>
+
+    <div class="result-box">
+      <h2>Results</h2>
+      <p id="volume">Volume: -</p>
+      <p id="surface">Surface Area: -</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
